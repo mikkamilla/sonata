@@ -1,0 +1,167 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Sonata Coffee Bar{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" 
+             alt="Beautiful coffee shop interior" 
+             class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-coffee-900/60"></div>
+    </div>
+    
+    <div class="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
+        <h1 class="text-6xl md:text-7xl font-display font-bold mb-6">
+            Welcome to Sonata
+        </h1>
+        <p class="text-xl md:text-2xl text-cream-100 mb-8">
+            Where every cup tells a story and every moment creates a memory
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="{{ url_for('locations_page') }}" class="btn-primary text-lg px-8 py-4">
+                Find Our Locations
+            </a>
+            <a href="{{ url_for('careers') }}" class="btn-secondary text-lg px-8 py-4">
+                Join Our Team
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="section-padding">
+    <div class="max-w-6xl mx-auto">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-4xl font-display font-bold text-coffee-900 mb-6">
+                    Crafted with Passion
+                </h2>
+                <p class="text-lg text-coffee-700 mb-6">
+                    At Sonata Coffee Bar, we believe that great coffee is more than just a beverage – it's an experience. 
+                    Our skilled baristas carefully craft each cup using premium beans sourced from sustainable farms around the world.
+                </p>
+                <p class="text-lg text-coffee-700 mb-8">
+                    Whether you're starting your morning, taking a break from work, or catching up with friends, 
+                    we provide the perfect atmosphere to savor life's special moments.
+                </p>
+                <a href="{{ url_for('locations_page') }}" class="btn-primary">
+                    Visit Us Today
+                </a>
+            </div>
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
+                     alt="Barista preparing coffee" 
+                     class="w-full h-96 object-cover rounded-lg shadow-lg">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="section-padding bg-coffee-50">
+    <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-display font-bold text-coffee-900 mb-4">
+                What Makes Us Special
+            </h2>
+            <p class="text-lg text-coffee-700 max-w-3xl mx-auto">
+                Discover what sets Sonata Coffee Bar apart from the rest
+            </p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="coffee-card p-8 text-center">
+                <div class="w-16 h-16 bg-coffee-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="h-8 w-8 text-coffee-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold text-coffee-900 mb-3">Premium Quality</h3>
+                <p class="text-coffee-700">We source our beans from the finest coffee farms, ensuring every cup meets our high standards for flavor and quality.</p>
+            </div>
+            
+            <div class="coffee-card p-8 text-center">
+                <div class="w-16 h-16 bg-coffee-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="h-8 w-8 text-coffee-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold text-coffee-900 mb-3">Expert Baristas</h3>
+                <p class="text-coffee-700">Our skilled team is passionate about coffee craft, trained to create the perfect cup and provide exceptional service.</p>
+            </div>
+            
+            <div class="coffee-card p-8 text-center">
+                <div class="w-16 h-16 bg-coffee-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="h-8 w-8 text-coffee-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold text-coffee-900 mb-3">Cozy Atmosphere</h3>
+                <p class="text-coffee-700">Relax in our thoughtfully designed spaces, perfect for work, meetings, or simply enjoying a moment of tranquility.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Locations Preview -->
+<section class="section-padding">
+    <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-display font-bold text-coffee-900 mb-4">
+                Visit Our Locations
+            </h2>
+            <p class="text-lg text-coffee-700">
+                Two beautiful spaces in Dublin to serve you
+            </p>
+        </div>
+        
+        <div class="grid lg:grid-cols-2 gap-8">
+            {% for location in locations %}
+            <div class="coffee-card">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="{{ location.image }}" 
+                         alt="{{ location.name }}" 
+                         class="w-full h-full object-cover transition-transform duration-300 hover:scale-105">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-coffee-900 mb-2">{{ location.name }}</h3>
+                    <p class="text-coffee-700 mb-4">{{ location.description }}</p>
+                    <div class="flex items-center text-coffee-600 mb-4">
+                        <svg class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                        </svg>
+                        <span class="text-sm">{{ location.address }}</span>
+                    </div>
+                    <a href="{{ url_for('locations_page') }}" class="btn-primary">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="section-padding bg-coffee-900 text-white">
+    <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-4xl font-display font-bold mb-4">
+            Ready to Join Our Story?
+        </h2>
+        <p class="text-xl text-cream-100 mb-8">
+            Whether you're looking for your next career opportunity or just want to get in touch, we'd love to hear from you.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="{{ url_for('careers') }}" class="bg-cream-100 text-coffee-900 px-8 py-4 rounded-lg font-semibold hover:bg-cream-200 transition-colors">
+                View Career Opportunities
+            </a>
+            <a href="{{ url_for('contact') }}" class="border-2 border-cream-100 text-cream-100 px-8 py-4 rounded-lg font-semibold hover:bg-cream-100 hover:text-coffee-900 transition-colors">
+                Contact Us
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}</a>

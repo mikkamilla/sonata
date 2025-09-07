@@ -1,0 +1,212 @@
+{% extends "base.html" %}
+
+{% block title %}Careers - Join Our Team at Sonata Coffee Bar{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="relative h-96 flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+            alt="Coffee team working together" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-coffee-900/70"></div>
+    </div>
+
+    <div class="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
+        <h1 class="text-5xl md:text-6xl font-display font-bold mb-6">
+            Join Our Team
+        </h1>
+        <p class="text-xl md:text-2xl text-cream-100">
+            Be part of something special. Create memorable coffee experiences with us.
+        </p>
+    </div>
+</section>
+
+<!-- Why Work With Us -->
+<section class="section-padding">
+    <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-display font-bold text-coffee-900 mb-4">
+                Why Work at Sonata Coffee Bar?
+            </h2>
+            <p class="text-lg text-coffee-700 max-w-3xl mx-auto">
+                We're more than just a coffee shop – we're a community of passionate individuals who believe in creating
+                exceptional experiences, one cup at a time.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 mb-12">
+            <div class="text-center">
+                <div class="w-16 h-16 bg-coffee-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="h-8 w-8 text-coffee-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold text-coffee-900 mb-2">Great Team Culture</h3>
+                <p class="text-coffee-700">Work alongside passionate coffee enthusiasts who support each other's growth
+                    and success.</p>
+            </div>
+
+            <div class="text-center">
+                <div class="w-16 h-16 bg-coffee-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="h-8 w-8 text-coffee-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold text-coffee-900 mb-2">Learning & Development</h3>
+                <p class="text-coffee-700">Continuous training in coffee craft, customer service, and professional
+                    development opportunities.</p>
+            </div>
+
+            <div class="text-center">
+                <div class="w-16 h-16 bg-coffee-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="h-8 w-8 text-coffee-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold text-coffee-900 mb-2">Competitive Benefits</h3>
+                <p class="text-coffee-700">Competitive wages, flexible scheduling, employee discounts, and opportunities
+                    for advancement.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Application Form -->
+<section class="section-padding bg-coffee-50">
+    <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-8">
+            <h2 class="text-3xl font-display font-bold text-coffee-900 mb-4">
+                Apply Now
+            </h2>
+            <p class="text-lg text-coffee-700">
+                Ready to join our team? Fill out the form below and we'll get back to you soon.
+            </p>
+        </div>
+
+        <div class="coffee-card max-w-2xl mx-auto">
+            <form method="POST" enctype="multipart/form-data" class="space-y-6">
+                <!-- Name Fields -->
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="first_name" class="block text-sm font-medium text-coffee-900 mb-2">
+                            First Name *
+                        </label>
+                        <input type="text" id="first_name" name="first_name" required
+                            class="w-full px-4 py-3 border border-coffee-200 rounded-lg focus:ring-2 focus:ring-coffee-500 focus:border-coffee-500 transition-colors"
+                            placeholder="Enter your first name">
+                    </div>
+
+                    <div>
+                        <label for="last_name" class="block text-sm font-medium text-coffee-900 mb-2">
+                            Last Name *
+                        </label>
+                        <input type="text" id="last_name" name="last_name" required
+                            class="w-full px-4 py-3 border border-coffee-200 rounded-lg focus:ring-2 focus:ring-coffee-500 focus:border-coffee-500 transition-colors"
+                            placeholder="Enter your last name">
+                    </div>
+                </div>
+
+                <!-- Email -->
+                <div>
+                    <label for="email" class="block text-sm font-medium text-coffee-900 mb-2">
+                        Email Address *
+                    </label>
+                    <input type="email" id="email" name="email" required
+                        class="w-full px-4 py-3 border border-coffee-200 rounded-lg focus:ring-2 focus:ring-coffee-500 focus:border-coffee-500 transition-colors"
+                        placeholder="Enter your email address">
+                </div>
+
+                <!-- Message -->
+                <div>
+                    <label for="message" class="block text-sm font-medium text-coffee-900 mb-2">
+                        Tell us about yourself
+                        <span class="text-coffee-600 font-normal">(Optional)</span>
+                    </label>
+                    <textarea id="message" name="message" rows="4"
+                        class="w-full px-4 py-3 border border-coffee-200 rounded-lg focus:ring-2 focus:ring-coffee-500 focus:border-coffee-500 transition-colors resize-vertical"
+                        placeholder="Tell us about your experience, why you want to work with us, or any other relevant information..."></textarea>
+                </div>
+
+                <!-- File Upload -->
+                <div>
+                    <label for="cv_file" class="block text-sm font-medium text-coffee-900 mb-2">
+                        Upload your CV/Resume
+                        <span class="text-coffee-600 font-normal">(Optional)</span>
+                    </label>
+                    <div class="relative">
+                        <input type="file" id="cv_file" name="cv_file" accept=".pdf,.doc,.docx,.txt"
+                            class="w-full px-4 py-3 border border-coffee-200 rounded-lg focus:ring-2 focus:ring-coffee-500 focus:border-coffee-500 transition-colors file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-coffee-50 file:text-coffee-700 hover:file:bg-coffee-100">
+                        <p class="text-sm text-coffee-600 mt-2">
+                            Accepted formats: PDF, DOC, DOCX, TXT (Max size: 16MB)
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="pt-4">
+                    <button type="submit" class="w-full btn-primary text-center py-4 text-lg font-semibold">
+                        Submit Application
+                    </button>
+                </div>
+
+                <!-- Required Fields Note -->
+                <p class="text-sm text-coffee-600 text-center">
+                    * Required fields
+                </p>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- Current Openings -->
+<section class="section-padding">
+    <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-display font-bold text-coffee-900 mb-4">
+                Current Openings
+            </h2>
+            <p class="text-lg text-coffee-700">
+                We're always looking for passionate individuals to join our team
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="coffee-card">
+                <h3 class="text-xl font-semibold text-coffee-900 mb-2">Barista</h3>
+                <p class="text-coffee-700 mb-4">Full-time and part-time positions available. Experience with espresso
+                    machines preferred but not required.</p>
+                <div class="text-sm text-coffee-600">
+                    <p>• Both locations</p>
+                    <p>• Flexible hours</p>
+                    <p>• Training provided</p>
+                </div>
+            </div>
+
+            <div class="coffee-card">
+                <h3 class="text-xl font-semibold text-coffee-900 mb-2">Shift Supervisor</h3>
+                <p class="text-coffee-700 mb-4">Lead a team of baristas and ensure exceptional customer service during
+                    your shifts.</p>
+                <div class="text-sm text-coffee-600">
+                    <p>• Leadership experience preferred</p>
+                    <p>• Full-time position</p>
+                    <p>• Competitive salary</p>
+                </div>
+            </div>
+
+            <div class="coffee-card">
+                <h3 class="text-xl font-semibold text-coffee-900 mb-2">Kitchen Assistant</h3>
+                <p class="text-coffee-700 mb-4">Help prepare our delicious pastries and light meals. Food handling
+                    experience a plus.</p>
+                <div class="text-sm text-coffee-600">
+                    <p>• Morning shifts available</p>
+                    <p>• Part-time or full-time</p>
+                    <p>• Food safety training provided</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
